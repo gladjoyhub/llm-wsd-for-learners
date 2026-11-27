@@ -1,0 +1,13 @@
+{
+  "_comment": "Hand-labeled senses for examples/sample_text.txt, keyed 'line:lemma' (1-based line).",
+  "1:bank": 1,
+  "2:check": 2,
+  "2:bank": 2,
+  "3:light": 2,
+  "4:light": 3,
+  "5:fair": 1,
+  "6:fair": 2,
+  "7:note": 1,
+  "8:play": 2,
+  "8:note": 2
+}

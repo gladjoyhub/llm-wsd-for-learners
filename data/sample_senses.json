@@ -1,0 +1,38 @@
+{
+  "_comment": "Tiny hand-written sense inventory for the examples and tests. In iconRead the inventory is WordNet + OED, stored in PostgreSQL.",
+  "bank": [
+    {"def_id": 1, "definition": "the land along the side of a river or lake"},
+    {"def_id": 2, "definition": "a business that keeps money for customers and lends money"},
+    {"def_id": 3, "definition": "a supply of something kept for later use, such as blood"}
+  ],
+  "check": [
+    {"def_id": 1, "definition": "an act of looking at something to make sure it is correct"},
+    {"def_id": 2, "definition": "a written order telling a bank to pay money from an account"},
+    {"def_id": 3, "definition": "the bill for food and drinks in a restaurant"}
+  ],
+  "deposit": [
+    {"def_id": 1, "definition": "to put money into a bank account"}
+  ],
+  "fair": [
+    {"def_id": 1, "definition": "treating people equally and honestly"},
+    {"def_id": 2, "definition": "an outdoor event with rides, games and contests"},
+    {"def_id": 3, "definition": "neither very good nor very bad; average"},
+    {"def_id": 4, "definition": "of weather: clear and sunny"}
+  ],
+  "light": [
+    {"def_id": 1, "definition": "the energy from the sun or a lamp that lets us see"},
+    {"def_id": 2, "definition": "a lamp or other device that gives light, which you can turn on or off"},
+    {"def_id": 3, "definition": "not heavy; easy to lift or carry"},
+    {"def_id": 4, "definition": "pale in color"}
+  ],
+  "note": [
+    {"def_id": 1, "definition": "a short written message or record to help you remember something"},
+    {"def_id": 2, "definition": "a single musical sound of a particular pitch"},
+    {"def_id": 3, "definition": "a piece of paper money"}
+  ],
+  "play": [
+    {"def_id": 1, "definition": "to take part in a game or sport"},
+    {"def_id": 2, "definition": "to make music on a musical instrument"},
+    {"def_id": 3, "definition": "a story performed on a stage by actors"}
+  ]
+}
